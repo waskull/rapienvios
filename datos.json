@@ -1,0 +1,1099 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$Ximb3IX1GhcjEFqWpqDvMz$mQiuLGf759jE7npG3fegDkQDwPeqWuZ7PFDaHfxbV9g=",
+    "last_login": "2026-11-21T19:41:00.374Z",
+    "is_superuser": true,
+    "username": "martin",
+    "first_name": "Martin",
+    "last_name": "Castillo",
+    "email": "mrtncsto@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-09-12T19:48:11Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "d11cs9yzmw7yykdxt1qc8fdii062qedz",
+  "fields": {
+    "session_data": ".eJxVjDEOgzAMAP_iuYowobFh7M4bIsdJGtoKJAJT1b9XSAztene6N3jZt-L3mlY_RRgA4fLLgugzzYeID5nvi9Fl3tYpmCMxp61mXGJ63c72b1CkFhiA2ysJW-wbSS1yw6iSsQuoHANmRVbqbGedoyaTy5x765I4JSRMZOHzBcQkNxs:1xNEjY:_n0FrdGEE-01HyOcR1feOSn5eYU9RhaaZEbiYVrm44A",
+    "expire_date": "2026-11-14T19:27:20.608Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "hry54b06jte7kv99y9r9uh5cclajo0ko",
+  "fields": {
+    "session_data": ".eJxVjDEOgzAMAP_iuYowobFh7M4bIsdJGtoKJAJT1b9XSAztene6N3jZt-L3mlY_RRgA4fLLgugzzYeID5nvi9Fl3tYpmCMxp61mXGJ63c72b1CkFhiA2ysJW-wbSS1yw6iSsQuoHANmRVbqbGedoyaTy5x765I4JSRMZOHzBcQkNxs:1xUqxI:dIA5RHhspUWfP_tP9QlLBM6To-3ir_N7uOaDdh83XSc",
+    "expire_date": "2026-12-05T19:41:00.380Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "nol16116w0mtkirp3zi3x1axuyzyd934",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2hCmIDN16b5naIYBpGpoUtqV8e7apAvd_vfef6mRt7WMW0vLOEV1UaBOv1tgeaS6g3jnepu1zHVdpqB3RR-06WGO6Xk93L-Dwq18a-rOyGShN5w6IEMgnMEFEIoBsgAJOuus92gy-ky5tz6xFwSEhFa9P8QkNxs:1x81C7:BQDOiVnQbMFmNv-kjMVlBuKWGGfXKPINmKNDX5whyAk",
+    "expire_date": "2026-10-03T19:57:55.037Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "qka54ffpxkrrz0yxs4v3j94da5cb4v2n",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2hCmIDN16b5naIYBpGpoUtqV8e7apAvd_vfef6mRt7WMW0vLOEV1UaBOv1tgeaS6g3jnepu1zHVdpqB3RR-06WGO6Xk93L-Dwq18a-rOyGShN5w6IEMgnMEFEIoBsgAJOuus92gy-ky5tz6xFwSEhFa9P8QkNxs:1x5Tn0:opa2tBXd-XnfG9Gt9OVr15eiLmAkS8QEcZ2E4bmcJfI",
+    "expire_date": "2026-09-26T19:53:30.830Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "rvt77md8e4s3wfz88r8s2ga32kn2nn5t",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2hCmIDN16b5naIYBpGpoUtqV8e7apAvd_vfef6mRt7WMW0vLOEV1UaBOv1tgeaS6g3jnepu1zHVdpqB3RR-06WGO6Xk93L-Dwq18a-rOyGShN5w6IEMgnMEFEIoBsgAJOuus92gy-ky5tz6xFwSEhFa9P8QkNxs:1xI9cb:pTv6_1XsPe8eVf-IAp63tj1gOKZDmQZDSQuBtyTAjNQ",
+    "expire_date": "2026-10-31T18:59:09.721Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "v4vfc5dk4ni59fh4d0bg874bnk7lbuob",
+  "fields": {
+    "session_data": ".eJxVjDEOgzAMAP_iuYowobFh7M4bIsdJGtoKJAJT1b9XSAztene6N3jZt-L3mlY_RRgA4fLLgugzzYeID5nvi9Fl3tYpmCMxp61mXGJ63c72b1CkFhiA2ysJW-wbSS1yw6iSsQuoHANmRVbqbGedoyaTy5x765I4JSRMZOHzBcQkNxs:1xKeyQ:bpkB0gZ-wGxBWAVSHKD8CUj-nrHlxXGnDH_vaIX51iM",
+    "expire_date": "2026-11-07T16:52:02.042Z"
+  }
+},
+{
+  "model": "cuentas.perfil",
+  "pk": 1,
+  "fields": {
+    "cedula": "23123123",
+    "telefono": "324324324",
+    "direccion": "dfdgdfgdsfgsfdg",
+    "rol": "gerente",
+    "usuario": [
+      "martin"
+    ]
+  }
+},
+{
+  "model": "encomiendas.guiaenvio",
+  "pk": 1,
+  "fields": {
+    "numero_guia": "CA-104324234324",
+    "remitente": [
+      "martin"
+    ],
+    "destinatario": [
+      "martin"
+    ],
+    "creado_por": [
+      "martin"
+    ],
+    "fecha_creacion": "2026-09-19T20:11:25.639Z",
+    "agencia_origen": 1,
+    "agencia_destino": 2,
+    "peso_kg": "1.00",
+    "monto_bolivares": "8000.00",
+    "monto_usd": "9.00",
+    "estado_actual": "disponible"
+  }
+},
+{
+  "model": "encomiendas.guiaenvio",
+  "pk": 2,
+  "fields": {
+    "numero_guia": "366A0E5B",
+    "remitente": [
+      "martin"
+    ],
+    "destinatario": [
+      "martin"
+    ],
+    "creado_por": [
+      "martin"
+    ],
+    "fecha_creacion": "2026-09-19T20:14:35.326Z",
+    "agencia_origen": 2,
+    "agencia_destino": 1,
+    "peso_kg": "2.00",
+    "monto_bolivares": "16000.00",
+    "monto_usd": "18.00",
+    "estado_actual": "registrado"
+  }
+},
+{
+  "model": "encomiendas.guiaenvio",
+  "pk": 3,
+  "fields": {
+    "numero_guia": "D40FDCA4",
+    "remitente": [
+      "martin"
+    ],
+    "destinatario": null,
+    "creado_por": null,
+    "fecha_creacion": "2026-10-03T20:00:31.867Z",
+    "agencia_origen": 1,
+    "agencia_destino": 2,
+    "peso_kg": "1.00",
+    "monto_bolivares": "1000.00",
+    "monto_usd": "1.50",
+    "estado_actual": "registrado"
+  }
+},
+{
+  "model": "encomiendas.guiaenvio",
+  "pk": 4,
+  "fields": {
+    "numero_guia": "033AA21C03C34A27B2F182562C034760",
+    "remitente": [
+      "martin"
+    ],
+    "destinatario": [
+      "martin"
+    ],
+    "creado_por": [
+      "martin"
+    ],
+    "fecha_creacion": "2026-10-24T17:23:41.307Z",
+    "agencia_origen": 1,
+    "agencia_destino": 3,
+    "peso_kg": "1.00",
+    "monto_bolivares": "22.00",
+    "monto_usd": "22.00",
+    "estado_actual": "registrado"
+  }
+},
+{
+  "model": "encomiendas.guiaenvio",
+  "pk": 5,
+  "fields": {
+    "numero_guia": "F0B13576A8C2485F81B603ABDBBAFD94",
+    "remitente": [
+      "martin"
+    ],
+    "destinatario": [
+      "martin"
+    ],
+    "creado_por": [
+      "martin"
+    ],
+    "fecha_creacion": "2026-10-24T17:23:52.263Z",
+    "agencia_origen": 2,
+    "agencia_destino": 1,
+    "peso_kg": "1.00",
+    "monto_bolivares": "23.00",
+    "monto_usd": "32.00",
+    "estado_actual": "registrado"
+  }
+},
+{
+  "model": "encomiendas.guiaenvio",
+  "pk": 6,
+  "fields": {
+    "numero_guia": "3F3EEF403A5A445BACF80B244543856B",
+    "remitente": [
+      "martin"
+    ],
+    "destinatario": [
+      "martin"
+    ],
+    "creado_por": [
+      "martin"
+    ],
+    "fecha_creacion": "2026-10-24T17:24:10.753Z",
+    "agencia_origen": 3,
+    "agencia_destino": 1,
+    "peso_kg": "4.00",
+    "monto_bolivares": "234.00",
+    "monto_usd": "0.40",
+    "estado_actual": "registrado"
+  }
+},
+{
+  "model": "encomiendas.guiaenvio",
+  "pk": 7,
+  "fields": {
+    "numero_guia": "2CE9CF8BBE334CA486DE56302D191F6D",
+    "remitente": [
+      "martin"
+    ],
+    "destinatario": [
+      "martin"
+    ],
+    "creado_por": [
+      "martin"
+    ],
+    "fecha_creacion": "2026-10-24T17:24:29.972Z",
+    "agencia_origen": 3,
+    "agencia_destino": 1,
+    "peso_kg": "1.00",
+    "monto_bolivares": "22.00",
+    "monto_usd": "111.00",
+    "estado_actual": "registrado"
+  }
+},
+{
+  "model": "encomiendas.guiaenvio",
+  "pk": 8,
+  "fields": {
+    "numero_guia": "78435A3F8C50424793BA619A0688AD55",
+    "remitente": [
+      "martin"
+    ],
+    "destinatario": [
+      "martin"
+    ],
+    "creado_por": [
+      "martin"
+    ],
+    "fecha_creacion": "2026-10-24T17:24:42.828Z",
+    "agencia_origen": 2,
+    "agencia_destino": 3,
+    "peso_kg": "3.00",
+    "monto_bolivares": "1111.00",
+    "monto_usd": "12.00",
+    "estado_actual": "registrado"
+  }
+},
+{
+  "model": "encomiendas.guiaenvio",
+  "pk": 9,
+  "fields": {
+    "numero_guia": "8390440B6B014969A77B57BE2247ED9E",
+    "remitente": [
+      "martin"
+    ],
+    "destinatario": [
+      "martin"
+    ],
+    "creado_por": [
+      "martin"
+    ],
+    "fecha_creacion": "2026-10-24T17:24:55.301Z",
+    "agencia_origen": 2,
+    "agencia_destino": 3,
+    "peso_kg": "2.00",
+    "monto_bolivares": "4123.00",
+    "monto_usd": "12.00",
+    "estado_actual": "registrado"
+  }
+},
+{
+  "model": "encomiendas.guiaenvio",
+  "pk": 10,
+  "fields": {
+    "numero_guia": "E0DE788215754648B22B04C350793D10",
+    "remitente": [
+      "martin"
+    ],
+    "destinatario": [
+      "martin"
+    ],
+    "creado_por": [
+      "martin"
+    ],
+    "fecha_creacion": "2026-10-24T17:25:11.556Z",
+    "agencia_origen": 1,
+    "agencia_destino": 3,
+    "peso_kg": "2.00",
+    "monto_bolivares": "1992.00",
+    "monto_usd": "3.00",
+    "estado_actual": "registrado"
+  }
+},
+{
+  "model": "encomiendas.guiaenvio",
+  "pk": 11,
+  "fields": {
+    "numero_guia": "BE3CEAB6605D47CF9D818402A4B29780",
+    "remitente": [
+      "martin"
+    ],
+    "destinatario": [
+      "martin"
+    ],
+    "creado_por": [
+      "martin"
+    ],
+    "fecha_creacion": "2026-10-24T17:25:24.253Z",
+    "agencia_origen": 2,
+    "agencia_destino": 3,
+    "peso_kg": "1.00",
+    "monto_bolivares": "22.00",
+    "monto_usd": "32.00",
+    "estado_actual": "extraviado"
+  }
+},
+{
+  "model": "encomiendas.historialseguimiento",
+  "pk": 1,
+  "fields": {
+    "guia": 1,
+    "estado": "registrado",
+    "observacion": "El producto se ha registrado satisfactoriamente",
+    "fecha_actualizacion": "2026-09-19T20:11:25.642Z",
+    "actualiado_por": [
+      "martin"
+    ]
+  }
+},
+{
+  "model": "encomiendas.historialseguimiento",
+  "pk": 2,
+  "fields": {
+    "guia": 2,
+    "estado": "disponible",
+    "observacion": "drhsrgs",
+    "fecha_actualizacion": "2026-10-24T18:33:35.478Z",
+    "actualiado_por": [
+      "martin"
+    ]
+  }
+},
+{
+  "model": "encomiendas.historialseguimiento",
+  "pk": 3,
+  "fields": {
+    "guia": 5,
+    "estado": "entregado",
+    "observacion": "fdgsdfgs",
+    "fecha_actualizacion": "2026-10-24T18:33:41.506Z",
+    "actualiado_por": [
+      "martin"
+    ]
+  }
+},
+{
+  "model": "encomiendas.historialseguimiento",
+  "pk": 4,
+  "fields": {
+    "guia": 7,
+    "estado": "en_agencia",
+    "observacion": "dgzsdfgzs",
+    "fecha_actualizacion": "2026-10-24T18:33:47.658Z",
+    "actualiado_por": [
+      "martin"
+    ]
+  }
+},
+{
+  "model": "ubicaciones.estado",
+  "pk": 1,
+  "fields": {
+    "nombre": "Monagas"
+  }
+},
+{
+  "model": "ubicaciones.estado",
+  "pk": 2,
+  "fields": {
+    "nombre": "Anzoategui"
+  }
+},
+{
+  "model": "ubicaciones.estado",
+  "pk": 3,
+  "fields": {
+    "nombre": "Nueva Esparta"
+  }
+},
+{
+  "model": "ubicaciones.estado",
+  "pk": 4,
+  "fields": {
+    "nombre": "Nueva Esparta"
+  }
+},
+{
+  "model": "ubicaciones.ciudad",
+  "pk": 1,
+  "fields": {
+    "nombre": "Maturin",
+    "estado": 1
+  }
+},
+{
+  "model": "ubicaciones.ciudad",
+  "pk": 2,
+  "fields": {
+    "nombre": "Lecheria",
+    "estado": 2
+  }
+},
+{
+  "model": "ubicaciones.ciudad",
+  "pk": 3,
+  "fields": {
+    "nombre": "Margarita",
+    "estado": 3
+  }
+},
+{
+  "model": "ubicaciones.agencia",
+  "pk": 1,
+  "fields": {
+    "nombre": "RapiLecheria",
+    "codigo": "1111",
+    "direccion": "frente a un farmatatodo",
+    "ciudad": 2,
+    "rif": "J0432234634"
+  }
+},
+{
+  "model": "ubicaciones.agencia",
+  "pk": 2,
+  "fields": {
+    "nombre": "RapiMaturin",
+    "codigo": "1112",
+    "direccion": "Al lado de la casa de Alessandra",
+    "ciudad": 1,
+    "rif": "J432423423432"
+  }
+},
+{
+  "model": "ubicaciones.agencia",
+  "pk": 3,
+  "fields": {
+    "nombre": "Eudis Separados",
+    "codigo": "011a2f7cfa134d0bbf28c9744ce78c03",
+    "direccion": "al lado de cines unidos",
+    "ciudad": 2,
+    "rif": "J35435345433423"
+  }
+},
+{
+  "model": "chatbot.conversacion",
+  "pk": 1,
+  "fields": {
+    "pregunta": "dame la informacion de este paquete: e0de788215754648b22b04c350793d10",
+    "respuesta": "Paquete E0DE788215754648B22B04C350793D10: Remitente martin, Destinatario martin, Peso 2.00, Estado registrado. Aparece registrado en la agencia RapiLecheria (Lecheria - Anzoategui, frente a un farmatatodo) y en la agencia RapiMaturin (Maturin - Monagas, Al lado de la casa de Alessandra).",
+    "temperatura": 0.8,
+    "usuario": [
+      "martin"
+    ],
+    "modelo": "deepseek/deepseek-v4.1-flash-1017"
+  }
+},
+{
+  "model": "chatbot.conversacion",
+  "pk": 13,
+  "fields": {
+    "pregunta": "dame la informacion sobre los paquetes en estado de extraviado",
+    "respuesta": "Paquete: BE3CEAB6605D47CF9D818402A4B29780 | Remitente: martin | Destinatario: martin | Peso: 1.00 | Estado: extraviado",
+    "temperatura": 0.8,
+    "usuario": [
+      "martin"
+    ],
+    "modelo": "openai/gpt-oss-120b"
+  }
+},
+{
+  "model": "chatbot.conversacion",
+  "pk": 14,
+  "fields": {
+    "pregunta": "dame la informacion sobre los paquetes en estado de extraviado",
+    "respuesta": "Paquete: BE3CEAB6605d47cf9d818402a4b29780 | remitente: martin | destinatario: martin | peso: 1.00 | estado: extraviado",
+    "temperatura": 0.8,
+    "usuario": [
+      "martin"
+    ],
+    "modelo": "openai/gpt-oss-120b"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-09-12T19:54:18.233Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "auth",
+      "user"
+    ],
+    "object_id": "1",
+    "object_repr": "martin",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"First name\", \"Last name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-09-19T19:59:18.158Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "ubicaciones",
+      "estado"
+    ],
+    "object_id": "1",
+    "object_repr": "Monagas",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-09-19T19:59:26.186Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "ubicaciones",
+      "estado"
+    ],
+    "object_id": "2",
+    "object_repr": "Anzoategui",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-09-19T19:59:44.772Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "ubicaciones",
+      "ciudad"
+    ],
+    "object_id": "1",
+    "object_repr": "Maturin - Monagas",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-09-19T19:59:54.445Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "ubicaciones",
+      "ciudad"
+    ],
+    "object_id": "2",
+    "object_repr": "Lecheria - Anzoategui",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-09-19T20:02:32.166Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "ubicaciones",
+      "agencia"
+    ],
+    "object_id": "1",
+    "object_repr": "RapiLecheria - J0432234634 - Lecheria",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-09-19T20:03:21.759Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "ubicaciones",
+      "agencia"
+    ],
+    "object_id": "2",
+    "object_repr": "RapiMaturin - J432423423432 - Maturin",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-09-19T20:11:25.643Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "encomiendas",
+      "guiaenvio"
+    ],
+    "object_id": "1",
+    "object_repr": "GuiaEnvio object (1)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2026-09-19T20:14:35.327Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "encomiendas",
+      "guiaenvio"
+    ],
+    "object_id": "2",
+    "object_repr": "GuiaEnvio object (2)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2026-10-17T18:59:36.126Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "encomiendas",
+      "guiaenvio"
+    ],
+    "object_id": "1",
+    "object_repr": "CA-104324234324 - disponible - Origen:RapiLecheria - J0432234634 - Lecheria - Destino:RapiMaturin",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Estado actual\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2026-10-24T17:23:41.308Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "encomiendas",
+      "guiaenvio"
+    ],
+    "object_id": "4",
+    "object_repr": "4 - 033AA21C03C34A27B2F182562C034760 - registrado",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 12,
+  "fields": {
+    "action_time": "2026-10-24T17:23:52.264Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "encomiendas",
+      "guiaenvio"
+    ],
+    "object_id": "5",
+    "object_repr": "5 - F0B13576A8C2485F81B603ABDBBAFD94 - registrado",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 13,
+  "fields": {
+    "action_time": "2026-10-24T17:24:10.755Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "encomiendas",
+      "guiaenvio"
+    ],
+    "object_id": "6",
+    "object_repr": "6 - 3F3EEF403A5A445BACF80B244543856B - registrado",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 14,
+  "fields": {
+    "action_time": "2026-10-24T17:24:29.973Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "encomiendas",
+      "guiaenvio"
+    ],
+    "object_id": "7",
+    "object_repr": "7 - 2CE9CF8BBE334CA486DE56302D191F6D - registrado",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 15,
+  "fields": {
+    "action_time": "2026-10-24T17:24:42.829Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "encomiendas",
+      "guiaenvio"
+    ],
+    "object_id": "8",
+    "object_repr": "8 - 78435A3F8C50424793BA619A0688AD55 - registrado",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 16,
+  "fields": {
+    "action_time": "2026-10-24T17:24:55.303Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "encomiendas",
+      "guiaenvio"
+    ],
+    "object_id": "9",
+    "object_repr": "9 - 8390440B6B014969A77B57BE2247ED9E - registrado",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 17,
+  "fields": {
+    "action_time": "2026-10-24T17:25:11.558Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "encomiendas",
+      "guiaenvio"
+    ],
+    "object_id": "10",
+    "object_repr": "10 - E0DE788215754648B22B04C350793D10 - registrado",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 18,
+  "fields": {
+    "action_time": "2026-10-24T17:25:24.255Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "encomiendas",
+      "guiaenvio"
+    ],
+    "object_id": "11",
+    "object_repr": "11 - BE3CEAB6605D47CF9D818402A4B29780 - extraviado",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 19,
+  "fields": {
+    "action_time": "2026-10-24T18:33:35.479Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "encomiendas",
+      "historialseguimiento"
+    ],
+    "object_id": "2",
+    "object_repr": "disponible - 366A0E5B - Martin Castillo",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 20,
+  "fields": {
+    "action_time": "2026-10-24T18:33:41.507Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "encomiendas",
+      "historialseguimiento"
+    ],
+    "object_id": "3",
+    "object_repr": "entregado - F0B13576A8C2485F81B603ABDBBAFD94 - Martin Castillo",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 21,
+  "fields": {
+    "action_time": "2026-10-24T18:33:47.658Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "encomiendas",
+      "historialseguimiento"
+    ],
+    "object_id": "4",
+    "object_repr": "en_agencia - 2CE9CF8BBE334CA486DE56302D191F6D - Martin Castillo",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 22,
+  "fields": {
+    "action_time": "2026-11-21T19:41:11.662Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "cuentas",
+      "perfil"
+    ],
+    "object_id": "1",
+    "object_repr": "Martin Castillo 23123123 - gerente",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 23,
+  "fields": {
+    "action_time": "2026-11-26T02:59:35.464Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "chatbot",
+      "conversacion"
+    ],
+    "object_id": "4",
+    "object_repr": "dame la informacion de este paquete: e0de788215754648b22b04c350793d10 - martin",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 24,
+  "fields": {
+    "action_time": "2026-11-26T02:59:40.806Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "chatbot",
+      "conversacion"
+    ],
+    "object_id": "3",
+    "object_repr": "dame la informacion de este paquete: e0de788215754648b22b04c350793d10 - martin",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 25,
+  "fields": {
+    "action_time": "2026-11-26T02:59:45.688Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "chatbot",
+      "conversacion"
+    ],
+    "object_id": "2",
+    "object_repr": "dame la informacion de este paquete: e0de788215754648b22b04c350793d10 - martin",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 26,
+  "fields": {
+    "action_time": "2026-11-26T05:02:03.323Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "chatbot",
+      "conversacion"
+    ],
+    "object_id": "11",
+    "object_repr": "dame la informacion sobre los paquetes en estado de extraviado - martin",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 27,
+  "fields": {
+    "action_time": "2026-11-26T05:02:03.323Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "chatbot",
+      "conversacion"
+    ],
+    "object_id": "10",
+    "object_repr": "dame la informacion sobre los paquetes en estado de cancelado - martin",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 28,
+  "fields": {
+    "action_time": "2026-11-26T05:02:03.323Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "chatbot",
+      "conversacion"
+    ],
+    "object_id": "9",
+    "object_repr": "dame la informacion sobre los paquetes en estado de cancelado - martin",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 29,
+  "fields": {
+    "action_time": "2026-11-26T05:02:03.323Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "chatbot",
+      "conversacion"
+    ],
+    "object_id": "8",
+    "object_repr": "dame la informacion sobre los paquetes en estado de cancelado - martin",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 30,
+  "fields": {
+    "action_time": "2026-11-26T05:02:03.323Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "chatbot",
+      "conversacion"
+    ],
+    "object_id": "7",
+    "object_repr": "dame la informacion sobre los paquetes en estado de cancelado - martin",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 31,
+  "fields": {
+    "action_time": "2026-11-26T05:02:03.323Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "chatbot",
+      "conversacion"
+    ],
+    "object_id": "6",
+    "object_repr": "dame la informacion de este paquete: e0de788215754648b22b04c350793d10 - martin",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 32,
+  "fields": {
+    "action_time": "2026-11-26T05:02:03.323Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "chatbot",
+      "conversacion"
+    ],
+    "object_id": "5",
+    "object_repr": "dame la informacion de este paquete: e0de788215754648b22b04c350793d10 - martin",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 33,
+  "fields": {
+    "action_time": "2026-11-26T05:03:11.214Z",
+    "user": [
+      "martin"
+    ],
+    "content_type": [
+      "chatbot",
+      "conversacion"
+    ],
+    "object_id": "12",
+    "object_repr": "dame la informacion sobre los paquetes en estado de extraviado - martin",
+    "action_flag": 3,
+    "change_message": ""
+  }
+}
+]
