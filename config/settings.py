@@ -24,13 +24,15 @@ v = getenv("DEBUG")
 DEBUG = True if v == "True" else False
 
 ALLOWED_HOSTS = [
-    'rapi-docker.onrender.com',
+    'rapienvios.onrender.com',
     'localhost',
     '127.0.0.1',
-    '0.0.0.0'
+    '0.0.0.0',
+    'rapi-docker.onrender.com',
 ]
 
 CSRF_TRUSTED_ORIGINS = [
+    'https://rapienvios.onrender.com',
     'https://rapi-docker.onrender.com',
 ]
 
